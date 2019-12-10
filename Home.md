@@ -17,7 +17,7 @@ by [Pavel Vinogrodav](wiki/Pavel Vinogrodav), [Ruslan Popovich](wiki/Ruslan Popo
 
 * [System Feature «Interface»](wiki/SRS/#Interface)
 
-* [System Feature «Fractional translation»](wiki/SRS/#Fractional translation)
+* [System Feature «Fractional translation»](wiki/SRS/#Fractional_translation)
 
 * [System Feature «Authorization»](wiki/SRS/#Authorization)
 
