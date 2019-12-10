@@ -15,7 +15,7 @@ by [Pavel Vinogrodav](wiki/Pavel Vinogrodav), [Ruslan Popovich](wiki/Ruslan Popo
 
 * [System Feature «Structure»](wiki/SRS/#Structure)
 
-* [System Feature «Interface»](wiki/SRS/#Interface)
+* [System Feature «Interface»](wiki/SRS/#32system-feature-interface)
 
 * [System Feature «Fractional translation»](wiki/SRS/#Fractional_translation)
 
