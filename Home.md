@@ -1,4 +1,4 @@
-Welcome to the Pavel-i-Ruslan wiki!
+
 # RichelieuCipher
 by [Pavel Vinogrodav](wiki/Pavel Vinogrodav), [Ruslan Popovich](wiki/Ruslan Popovich)
 ## Техническое задание
